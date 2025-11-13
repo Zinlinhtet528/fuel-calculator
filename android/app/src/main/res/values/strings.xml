@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MAI-Techlog</string>
+    <string name="title_activity_main">MAI-Techlog</string>
+    <string name="package_name">com.zinlinhtet.app</string>
+    <string name="custom_url_scheme">com.zinlinhtet.app</string>
+</resources>
